@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>拾词 · 查词</title><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><link id="favicon" rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%20width%3D%22128%22%20height%3D%22128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%22.28%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2308745e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2300503f%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%22126%22%20height%3D%22126%22%20rx%3D%2234%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20fill%3D%22%23fffaf0%22%20d%3D%22M61.6%2095C51%2084%2034%2083%2020%2089.5c-2.4%201-4.4-.3-4.4-3V43c0-10.5%2031-15.7%2043-1.5%202.1%202.6%203%205.6%203%208.5ZM66.4%2095C77%2084%2094%2083%20108%2089.5c2.4%201%204.4-.3%204.4-3V43c0-10.5-31-15.7-43-1.5-2.1%202.6-3%205.6-3%208.5Z%22%2F%3E%3Cpath%20fill%3D%22%23ffa915%22%20d%3D%22M87%2033.1a50%2050%200%200%201%2012%20.4v18.8l-6-4.6-6%204.6Z%22%2F%3E%3C%2Fsvg%3E"><style>/* Shici 5.5 */
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>拾词 · 查词</title><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><link id="favicon" rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%20width%3D%22128%22%20height%3D%22128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%22.28%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2308745e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2300503f%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%22126%22%20height%3D%22126%22%20rx%3D%2234%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20fill%3D%22%23fffaf0%22%20d%3D%22M61.6%2095C51%2084%2034%2083%2020%2089.5c-2.4%201-4.4-.3-4.4-3V43c0-10.5%2031-15.7%2043-1.5%202.1%202.6%203%205.6%203%208.5ZM66.4%2095C77%2084%2094%2083%20108%2089.5c2.4%201%204.4-.3%204.4-3V43c0-10.5-31-15.7-43-1.5-2.1%202.6-3%205.6-3%208.5Z%22%2F%3E%3Cpath%20fill%3D%22%23ffa915%22%20d%3D%22M87%2033.1a50%2050%200%200%201%2012%20.4v18.8l-6-4.6-6%204.6Z%22%2F%3E%3C%2Fsvg%3E"><style>/* Shici 5.6 */
 :root{color-scheme:only light;--bg:#fff;--paper:#f6f8f7;--soft:#f1f5f3;--ink:#152d27;--body:#293e38;--mut:#596e66;--quiet:#698078;--line:#e1e8e4;--rule:#edf1ef;--accent:#086651;--deep:#044d3e;--tint:#e6f3ec;--hover:#edf5f1;--amber:#cf8200;--bad:#ac452d;--font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;--serif:"Iowan Old Style","Charter","Georgia","Times New Roman","Songti SC",serif;--bar:59px;--wide:928px;--edge:clamp(20px,3.25vw,54px);background:var(--bg);color:var(--ink);font:14px/1.55 var(--font);-webkit-font-smoothing:antialiased;font-synthesis:weight style}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -236,6 +236,35 @@ dialog{padding-inline:16px}dialog .lbl{font-size:13px}
 #dictstat{margin-top:0}
 #prefs summary{cursor:pointer}
 
+
+/* The narrow layout shows one screen at a time. */
+#dictionary.phoneLookup{display:block;margin-top:0}
+#dictionary.phoneLookup #sidebar{position:relative;top:auto;max-height:none;padding:13px var(--edge) 4px}
+#dictionary.phoneLookup #divider{display:none}
+#dictionary.phoneLookup .search{min-height:48px;padding-block:2px}
+#dictionary.phoneLookup #query{font-size:16px}
+#dictionary.phoneLookup #go,#dictionary.phoneLookup #clearq{width:40px;height:42px;align-items:center;justify-content:center}
+#dictionary.phoneLookup #go svg{width:19px;height:19px}
+#dictionary.phoneLookup #qpanel{margin-top:12px;flex:none;overflow-y:auto;max-height:calc(100vh - var(--bar) - 90px);max-height:calc(100dvh - var(--bar) - 90px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#dictionary.phoneLookup #qitems{display:block}
+#dictionary.phoneLookup #qcaption{padding-left:5px;min-height:22px;margin-bottom:3px}
+#dictionary.phoneLookup .histrow{width:100%;padding:0;border:0;border-radius:6px}
+#dictionary.phoneLookup .histrow+.histrow{border-top:1px solid var(--rule)}
+#dictionary.phoneLookup .histrow button{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 6px;min-height:46px;min-width:0;font-size:16px}
+#dictionary.phoneLookup .hint{font-size:14px;max-width:54%;text-align:right;margin-left:auto}
+#dictionary.phoneLookup #meaning{padding:0 var(--edge) calc(26px + env(safe-area-inset-bottom,0px))}
+#dictionary.phoneLookup .wordline{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px}
+#dictionary.phoneLookup #wordBack{grid-area:1/1;justify-self:start;margin-left:-7px;padding:7px 6px;min-height:44px;font-size:14px;color:var(--accent);gap:3px}
+#wordBack svg{width:17px;height:17px;stroke-width:2}
+#dictionary.phoneLookup #copyword{grid-area:1/2;min-height:44px;margin-right:-6px}
+#dictionary.phoneLookup #wordHead{grid-area:2/1/3/3;min-height:34px;gap:5px 11px}
+#dictionary.phoneLookup #wordtitle:focus{outline:none}
+#dictionary.phoneLookup #matching button{min-height:34px}
+#dictionary.phoneLookup #pron button{min-height:34px}
+#dictionary.phoneLookup .collItem summary{padding-block:9px}
+#dictionary.phoneLookup .collItem summary:before{top:17px}
+#dictionary.phoneLookup .collItem[open]>summary:before{top:15px}
+
 </style></head><body>
 <header id="bar"><div class="barInner">
 <button id="home" aria-label="拾词首页"><img id="mark" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%20width%3D%22128%22%20height%3D%22128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%22.28%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2308745e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2300503f%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%22126%22%20height%3D%22126%22%20rx%3D%2234%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20fill%3D%22%23fffaf0%22%20d%3D%22M61.6%2095C51%2084%2034%2083%2020%2089.5c-2.4%201-4.4-.3-4.4-3V43c0-10.5%2031-15.7%2043-1.5%202.1%202.6%203%205.6%203%208.5ZM66.4%2095C77%2084%2094%2083%20108%2089.5c2.4%201%204.4-.3%204.4-3V43c0-10.5-31-15.7-43-1.5-2.1%202.6-3%205.6-3%208.5Z%22%2F%3E%3Cpath%20fill%3D%22%23ffa915%22%20d%3D%22M87%2033.1a50%2050%200%200%201%2012%20.4v18.8l-6-4.6-6%204.6Z%22%2F%3E%3C%2Fsvg%3E" width="33" height="33" alt="">拾词</button>
@@ -246,7 +275,7 @@ dialog{padding-inline:16px}dialog .lbl{font-size:13px}
 <aside id="sidebar"><div class="search"><input id="query" autocapitalize="off" autocorrect="off" enterkeyhint="search" placeholder="输入单词或中文" aria-label="查词" autocomplete="off" spellcheck="false"><button id="clearq" aria-label="清空查词" hidden><i data-i="x"></i></button><button id="go" class="icon" aria-label="查词" title="查词（Enter）"><i data-i="search"></i></button></div>
 <div id="qpanel" hidden><div class="row spread" id="qcaption"><span class="labelrow" id="listlabel">联想词</span></div><div id="qitems"></div></div>
 <div id="divider" role="separator" tabindex="0" aria-orientation="vertical" aria-label="拖动调整左栏宽度，双击恢复" title="拖动调整宽度，双击恢复" aria-valuemin="215" aria-valuemax="380" aria-valuenow="274"></div></aside>
-<article id="meaning" class="waiting"><div id="wordEmpty"><i data-i="book"></i><span>输入单词后，按回车查看释义和例句</span></div><div class="row spread wordline"><div id="wordHead"><h1 id="wordtitle"></h1><div class="row pron" id="pron"></div></div><button class="icon minor" id="copyword" title="复制释义"><i data-i="copy"></i>复制</button></div>
+<article id="meaning" class="waiting"><div id="wordEmpty"><i data-i="book"></i><span>输入单词后，按回车查看释义和例句</span></div><div class="row spread wordline"><button id="wordBack" class="icon" type="button" hidden><i data-i="back"></i>返回查词</button><div id="wordHead"><h1 id="wordtitle" tabindex="-1"></h1><div class="row pron" id="pron"></div></div><button class="icon minor" id="copyword" title="复制释义"><i data-i="copy"></i>复制</button></div>
 <div id="matching"></div><div id="qstate" class="muted" role="status"></div><div id="entries"></div>
 <details class="sources" id="sources"><summary>词条来源</summary><div id="citations"></div></details></article></section>
 <section class="work" id="translator" hidden>
@@ -280,7 +309,7 @@ dialog{padding-inline:16px}dialog .lbl{font-size:13px}
 <button id="forget" class="minor">清除密钥</button></details>
 <details><summary>快捷键与词典来源</summary><p class="note">按 / 查词，按 Esc 清空查词框。翻译时按 Ctrl / ⌘ + Enter 立即执行。图片修改后按 Ctrl / ⌘ + Z 撤销。</p>
 <p class="note">常用释义与扩展词库取自 <a href="https://github.com/skywind3000/ECDICT" target="_blank" rel="noreferrer">ECDICT · MIT</a>。简繁比对使用 <a href="https://github.com/BYVoid/OpenCC" target="_blank" rel="noreferrer">OpenCC · Apache 2.0</a> 字表。固定搭配例句由拾词编写。</p></details>
-<div class="row foot spread"><small>拾词 5.5</small><button class="primary" id="apply">完成</button></div></dialog>
+<div class="row foot spread"><small>拾词 5.6</small><button class="primary" id="apply">完成</button></div></dialog>
 <dialog id="editor" aria-labelledby="editTitle"><div class="row spread dialogHead"><h2 id="editTitle">修改图中文字</h2><button id="eclose" aria-label="关闭"><i data-i="x"></i></button></div><label class="stack">识别文字<textarea rows="3" id="rawline" placeholder="可以手动修正原文"></textarea></label>
 <div class="row"><button id="transline" class="soft minor">重新翻译这段</button><span id="estate" class="muted"></span></div>
 <label class="stack">图上译文<textarea rows="4" id="edited"></textarea></label><div class="row foot spread"><button id="restoreline">还原这块原图</button><button id="applyline" class="primary">写回图片</button></div></dialog>
@@ -571,6 +600,7 @@ function useDictionary(raw){
  refreshLookup()
 }
 function refreshLookup(){
+ if(entryView&&onPhone()&&mode==='word'){searchWord({save:false,word:entryView.pick});return}
  if(!query.value.trim()){listWords();return}
  qinput()
 }
@@ -660,7 +690,7 @@ function playRecording(a){
 
 const $=id=>document.getElementById(id),on=(id,fn)=>{$(id).onclick=fn},el=(tag,cls='',txt='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=txt;return n};
 const isFile=location.protocol==='file:',standalone=window===window.top,isEdge=/Edg\//.test(navigator.userAgent)||!!navigator.userAgentData?.brands?.some(b=>b.brand==='Microsoft Edge');
-const glyphs={book:'M12 6C9 4 5 3.5 2 5v14c3-1.5 7-1 10 1 3-2 7-2.5 10-1V5c-3-1.5-7-1-10 1Zm0 0v14',language:'M2 6h12M8 3v3m4 0c-1 6-5 10-10 12m3-9c1.4 3.1 3.1 5 6 7m1 5 5-13 5 13m-8.5-4h7',library:'M3 4h4v16H3zM10 4v16m3-15 4-1 4 15-4 1zM3 8h4M3 16h4',folder:'M3 19h16.5l2.2-11H4V5h5l2 2h9M3 19 2 5h2',recent:'M4 10a8.4 8.4 0 1 1 1.5 7M4 4v6h5m3-3v5l3.5 2',remove:'M3 6h18M9 6V3h6v3M5.5 6l1 14h11l1-14M10 10v6m4-6v6',undo:'M8 5 3 10l5 5M3 10h10a7 7 0 0 1 7 7v2',settings:'M4 6h5m4 0h7M4 12h10m4 0h2M4 18h2m4 0h10M9 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M14 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0M6 18a2 2 0 1 0 4 0 2 2 0 1 0-4 0',copy:'M9 9h11v12H9ZM15 6V3H4v12h2',sound:'M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6m3-9q6 6 0 12',x:'M5 5l14 14M19 5 5 19',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',swap:'M3 8h17l-4-4M21 16H4l4 4',save:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',paste:'M8 5H4v16h16V5h-4M8 3h8v5H8ZM8 12h8m-8 4h6',picture:'M3 4h18v16H3ZM4 17l6-6 5 5 2-2 4 4M14 9a1.5 1.5 0 1 1 3 0 1.5 1.5 0 1 1-3 0'};
+const glyphs={back:'M15 5l-7 7 7 7',book:'M12 6C9 4 5 3.5 2 5v14c3-1.5 7-1 10 1 3-2 7-2.5 10-1V5c-3-1.5-7-1-10 1Zm0 0v14',language:'M2 6h12M8 3v3m4 0c-1 6-5 10-10 12m3-9c1.4 3.1 3.1 5 6 7m1 5 5-13 5 13m-8.5-4h7',library:'M3 4h4v16H3zM10 4v16m3-15 4-1 4 15-4 1zM3 8h4M3 16h4',folder:'M3 19h16.5l2.2-11H4V5h5l2 2h9M3 19 2 5h2',recent:'M4 10a8.4 8.4 0 1 1 1.5 7M4 4v6h5m3-3v5l3.5 2',remove:'M3 6h18M9 6V3h6v3M5.5 6l1 14h11l1-14M10 10v6m4-6v6',undo:'M8 5 3 10l5 5M3 10h10a7 7 0 0 1 7 7v2',settings:'M4 6h5m4 0h7M4 12h10m4 0h2M4 18h2m4 0h10M9 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M14 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0M6 18a2 2 0 1 0 4 0 2 2 0 1 0-4 0',copy:'M9 9h11v12H9ZM15 6V3H4v12h2',sound:'M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6m3-9q6 6 0 12',x:'M5 5l14 14M19 5 5 19',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',swap:'M3 8h17l-4-4M21 16H4l4 4',save:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',paste:'M8 5H4v16h16V5h-4M8 3h8v5H8ZM8 12h8m-8 4h6',picture:'M3 4h18v16H3ZM4 17l6-6 5 5 2-2 4 4M14 9a1.5 1.5 0 1 1 3 0 1.5 1.5 0 1 1-3 0'};
 function icon(n){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),path=document.createElementNS('http://www.w3.org/2000/svg','path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');path.setAttribute('d',glyphs[n]);svg.append(path);return svg}
 for(const node of document.querySelectorAll('[data-i]'))node.replaceWith(icon(node.dataset.i));
 function btn(s,fn,cls='',ic){const b=el('button',cls,s);b.onclick=fn;if(ic){b.prepend(icon(ic));b.classList.add('icon')}return b}
@@ -684,9 +714,9 @@ function fixError(e){if(e?.name==='NotAllowedError'||e?.name==='InvalidStateErro
 function showMode(x){
  mode=x;document.title='拾词 · '+({word:'查词',text:'翻译',image:'图片翻译'})[x];for(const [id,v] of [['dictionary','word'],['translator','text'],['image','image']]){
  $(id).hidden=x!==v;$(v+'Tab').setAttribute('aria-current',x===v?'page':'false')}
- if(x==='word')$('query').focus({preventScroll:true});else if(x==='text')$('source').focus({preventScroll:true});else if(x==='image')fitPreview();window.scrollTo({top:0,behavior:'instant'})
+ if(x==='word'){if(!onPhone()||!entryView)$('query').focus({preventScroll:true})}else if(x==='text')$('source').focus({preventScroll:true});else if(x==='image')fitPreview();window.scrollTo({top:0,behavior:'instant'})
 }
-for(const id of ['word','text','image'])on(id+'Tab',()=>showMode(id));
+for(const id of ['word','text','image'])on(id+'Tab',()=>{if(id==='word'&&mode==='word'&&entryView){backToSearch();return}showMode(id)});
 on('home',()=>{showMode('word');clearLookup()});
 const wordEngine=routed(s=>status('qstate',s)),textEngine=routed(s=>status('tstate',s)),pictureEngine=routed(s=>status('imgstate',s));
 
@@ -771,7 +801,7 @@ on('apply',()=>{resetServices();for(const k of ['online','autoText'])prefs[k]=$(
  for(const k of ['provider'])prefs[k]=$(k).value;
  online=prefs.online;cloud=$('cloud').checked;held.region=$('region').value.trim();
  for(const i of ['ms','google','mw']){const k=$(i+'key');if(k.value.trim()){held[i]=k.value.trim();k.placeholder='本次已配置'}}
- write('shici5.preferences',prefs);closeSettings();listWords();if(mode==='text'&&src.value)textInput(true);else if(mode==='word'&&$('query').value)searchWord({save:false});note('设置已保存')});
+ write('shici5.preferences',prefs);closeSettings();listWords();if(mode==='text'&&src.value)textInput(true);else if(mode==='word'&&query.value){if(!onPhone()||entryView)searchWord({save:false,word:entryView?.pick});else qinput()};note('设置已保存')});
 on('getdict',()=>installDictionary());on('importdict',()=>$('csvdict').click());$('csvdict').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)installDictionary(f)};
 
 const localModels=new Map();let opusLock=Promise.resolve(),opusLib=null,modelLoading=false;
@@ -1149,6 +1179,81 @@ function renderEntry(w,d){
 }
 const query=$('query'),histKey='shici5.hist';
 let wordJob=null,currentWord='',highlight=-1,items=[],typingTimer;
+// A phone lookup is a navigation, while a desktop lookup keeps both panes.
+// Keep the draft and selected word in memory only, never in the URL or history state.
+const phoneLayout=window.matchMedia?.('(max-width: 660px), (max-width: 960px) and (max-height: 520px) and (pointer: coarse)');
+const onPhone=()=>!!phoneLayout?.matches;
+let entryView=null,forwardView=null,wideView=null,viewSerial=0;
+const backKey='shiciWordView';
+function syncLookupView(){
+ const small=onPhone(),reading=small&&!!entryView;
+ $('dictionary').classList.toggle('phoneLookup',small);
+ $('sidebar').hidden=reading;
+ $('meaning').hidden=small&&!reading;
+ $('wordBack').hidden=!reading;
+ if(reading){$('qpanel').hidden=true;$('qitems').replaceChildren();items=[];highlight=-1}
+}
+function openWordView(opts){
+ if(!onPhone()||mode!=='word')return;
+ if(!entryView){
+  const previous=opts.restore||(wideView?.term===query.value?wideView:null);
+  wideView=null;
+  entryView=previous||{
+   draft:opts.draft??query.value,offset:$('qpanel').scrollTop||0,
+   token:String(Date.now())+'-'+(++viewSerial),linked:false
+  };
+  if(!previous){
+   try{
+    const h=window.history;
+    if(h?.state?.[backKey]){
+     entryView.token=h.state[backKey];entryView.linked=true
+    }else if(h?.pushState){h.pushState({[backKey]:entryView.token},'');entryView.linked=true}
+   }catch{/* A local preview can still use the in-page back button. */}
+  }
+  forwardView=null
+ }
+ entryView.term=query.value;entryView.pick=opts.word||'';
+ query.blur();syncLookupView()
+}
+function backToSearch({traverse=true,blank=false}={}){
+ const page=entryView;if(!page)return;
+ entryView=null;forwardView=blank?null:page;
+ clearTimeout(typingTimer);wordJob?.abort();wordJob=null;
+ query.value=blank?'':page.draft;
+ resetEntry();syncLookupView();listWords();
+ if(!blank)$('qpanel').scrollTop=page.offset;
+ if(mode==='word')window.scrollTo({top:0,behavior:'instant'});
+ if(traverse&&page.linked&&window.history?.state?.[backKey]===page.token)window.history.back()
+}
+on('wordBack',()=>backToSearch());
+window.addEventListener('popstate',event=>{
+ const token=event.state?.[backKey];
+ if(wideView?.token!==token)wideView=null;
+ if(entryView?.linked&&token!==entryView.token){
+  backToSearch({traverse:false});
+  return
+ }
+ if(onPhone()&&forwardView&&token===forwardView.token&&!entryView){
+  const page=forwardView;
+  if(mode!=='word')showMode('word');
+  query.value=page.term;
+  searchWord({word:page.pick,save:false,restore:page})
+ }
+});
+function lookupLayoutChanged(){
+ if(!onPhone()){
+  wideView=entryView;entryView=null;forwardView=null;
+  syncLookupView();listWords(currentWord);
+  if(query.value.trim()&&!currentWord)qinput()
+ }else{
+  if(currentWord&&query.value.trim()&&mode==='word'&&document.activeElement!==query){
+   openWordView({word:currentWord});
+  }else{clearTimeout(typingTimer);syncLookupView();listWords()}
+ }
+}
+if(phoneLayout?.addEventListener)phoneLayout.addEventListener('change',lookupLayoutChanged);
+else phoneLayout?.addListener?.(lookupLayoutChanged);
+syncLookupView();
 function cleanHistory(a){if(!Array.isArray(a))return [];return [...new Set(a.map(r=>typeof r==='string'?r:r?.s).filter(s=>typeof s==='string'&&s.trim()&&s.length<=80&&!s.includes('\n')).map(s=>s.trim()))].slice(0,220)}
 function readHistory(){
  if(!prefs.keep)return [];
@@ -1164,7 +1269,7 @@ function renderHistory(){
  $('backup').disabled=$('clearhis').disabled=!hist.length;
  $('histstat').textContent=hist.length?'仅保存在当前浏览器，共 '+hist.length+' 条。':'还没有查词记录，仅在这台设备上保存。';
  for(const w of hist){
-  const line=el('div','histrow'),go=btn(w,()=>{closeSettings();showMode('word');query.value=w;searchWord()});
+  const line=el('div','histrow'),go=btn(w,()=>{const draft=query.value;closeSettings();showMode('word');query.value=w;searchWord({draft})});
   const del=btn('',()=>{if(!prefs.keep)return;hist=hist.filter(x=>x!==w);write(histKey,hist);renderHistory()},'icon','x');
   del.setAttribute('aria-label','移除 '+w);line.append(go,del);root.append(line)
  }
@@ -1186,7 +1291,7 @@ on('recover',()=>{if(prefs.keep)$('historyfile').click()});$('historyfile').onch
 };
 function listWords(pick=''){
  const panel=$('qitems'),s=query.value.trim(),q=norm(s);$('qpanel').scrollTop=0;highlight=-1;panel.replaceChildren();$('clearq').hidden=!query.value;
- $('qpanel').hidden=!q;items=[];if(!q)return;
+ $('qpanel').hidden=!q||!!entryView;items=[];if(!q||entryView)return;
  const labels=suggestWords(q);items=[...labels.keys()];$('qcaption').hidden=!items.length;
  if(!items.length){const row=el('div','histrow');row.append(btn(s.length>80?'在翻译页打开':'查询「'+s+'」',()=>searchWord()));panel.append(row)}
  for(const w of items){
@@ -1197,15 +1302,17 @@ function listWords(pick=''){
  }
 }
 function choose(w){
- if(zh(query.value)&&exactCN(query.value).includes(w))searchWord({word:w});
- else{query.value=lookupDisplay(w);searchWord()}
- query.focus();query.select()
+ const draft=query.value;
+ if(zh(draft)&&exactCN(draft).includes(w))searchWord({word:w,draft});
+ else{query.value=lookupDisplay(w);searchWord({draft})}
+ if(!onPhone()){query.focus();query.select()}
 }
 
-function clearLookup(){clearTimeout(typingTimer);wordJob?.abort();query.value='';resetEntry();listWords();query.focus()}
+function clearLookup(){if(entryView){backToSearch({blank:true});query.focus();return}clearTimeout(typingTimer);wordJob?.abort();query.value='';resetEntry();listWords();query.focus()}
 async function searchWord(opts={}){
  clearTimeout(typingTimer);const raw=query.value.trim();if(!raw){clearLookup();return}
  if(raw.length>80||raw.includes('\n')){src.value=raw;dir.value=destLang.value='auto';showMode('text');textInput(true);return}
+ openWordView(opts);
  wordJob?.abort();wordEngine.destroy();const job=wordJob=new AbortController(),sig=job.signal;let w=norm(raw)||raw;const isCn=zh(w);if(w!==currentWord)openedPhrases.clear();
  if(opts.save!==false)remember(raw);
  listWords(opts.word);$('sources').open=false;window.scrollTo({top:0});
@@ -1214,6 +1321,7 @@ async function searchWord(opts={}){
  currentWord=w;
  let d=baseEntry(w);if(isCn)d.cnQuery=raw;
  renderEntry(w,d);status('qstate',!d.groups.length?'正在查词…':'');
+ if(entryView&&mode==='word'&&!modal())$('wordtitle').focus({preventScroll:true});
  try{
   if(zh(w)){const en=await translateString(w,'zh',wordEngine,sig);sig.throwIfAborted();
    if(en&&en!==w&&!zh(en)){w=norm(en)||en;currentWord=w;d=baseEntry(w);d.cnQuery=raw;if(!d.groups.length)insertDef(groupOf(d,'other'),raw);d.machine=true;renderEntry(w,d)}}
@@ -1229,15 +1337,16 @@ async function searchWord(opts={}){
  }catch(e){if(!sig.aborted)status('qstate',d.groups.length?'':'未找到词条。可在设置中启用扩展词库或准备中英语言包。',!d.groups.length)}
 }
 function qinput(){
+ if(entryView)return;
  clearTimeout(typingTimer);wordJob?.abort();wordJob=null;status('qstate');
  const s=norm(query.value);if(!s){resetEntry();listWords();return}
- listWords();
+ listWords();if(onPhone()){resetEntry();return}
  const w=zh(s)?exactCN(s)[0]:s;
  if(!w||!(tableGloss(w)||localExtra.has(w)||baseLex.has(w))){resetEntry();return}
  if(w!==currentWord)resetEntry();
  typingTimer=setTimeout(()=>{if(s!==norm(query.value))return;const d=baseEntry(w);currentWord=w;if(zh(s))d.cnQuery=query.value.trim();renderEntry(w,d)},150)
 }
-query.oninput=e=>{if(!e.isComposing)qinput();else{clearTimeout(typingTimer);wordJob?.abort();listWords()}};query.oncompositionend=qinput;
+query.oninput=e=>{if(entryView)return;if(!e.isComposing)qinput();else{clearTimeout(typingTimer);wordJob?.abort();listWords()}};query.oncompositionend=()=>{if(!entryView)qinput()};
 query.onkeydown=e=>{
  if(e.isComposing)return;
  if(e.key==='Escape'){e.preventDefault();clearLookup()}
@@ -1629,8 +1738,8 @@ on('applyline',()=>{
 
 document.addEventListener('keydown',e=>{
  if(e.isComposing||modal())return;
-
- if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){e.preventDefault();showMode('word');query.select()}
+ if(e.key==='Escape'&&mode==='word'&&entryView){e.preventDefault();backToSearch();return}
+ if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){e.preventDefault();if(entryView)backToSearch();showMode('word');query.select()}
  if(e.key==='Enter'&&mode==='text'&&(e.metaKey||e.ctrlKey)){e.preventDefault();runText()}
  if(mode==='image'&&e.code==='KeyZ'&&(e.ctrlKey||e.metaKey)&&snapshots.length){e.preventDefault();$('undo').click()}
 });
